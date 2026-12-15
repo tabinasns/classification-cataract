@@ -2,7 +2,15 @@
 
 Aplikasi web berbasis **Streamlit** untuk mengklasifikasikan citra fundus retina menjadi terindikasi **katarak** atau **tidak alias normal**, menggunakan transfer learning (MobileNetV2) hasil perbandingan dengan VGG16. Proyek ini berasal dari tugas akhir (skripsi) dan publikasi ilmiah.
 
-**Demo:** [ISI: link Streamlit Cloud, atau hapus baris ini jika belum ada]
+**Demo:** 
+https://citrafundus-classification.streamlit.app/
+nb: aplikasi mungkin membutuhkan beberapa detik untuk bisa dijalankan
+
+## Tampilan Aplikasi
+| Terindikasi katarak | Tidak terindikasi katarak | Tidak teridentifikasi
+|---|---|---|
+| ![Hasil katarak](aset/hasil-katarak.png) | ![Hasil normal](aset/hasil-normal.png) | ![Hasil tidak teridentifikasi](aset/hasil-tidakteridentifikasi.png)
+
 
 > ⚠️ **Bukan alat diagnosis.** Proyek ini dibuat untuk tujuan penelitian dan pembelajaran. Hasil prediksi tidak menggantikan pemeriksaan oleh dokter mata.
 
@@ -27,12 +35,12 @@ Saat pengguna mengunggah gambar, aplikasi menjalankan alur berikut:
 
 1. **Validasi gambar.** Model pendeteksi fundus (`model_mobilenet_fundus.keras`) memeriksa apakah gambar benar-benar citra fundus. Jika bukan, aplikasi menampilkan peringatan dan berhenti.
 2. **Praproses.** Gambar diubah ukurannya menjadi 180×180 piksel, channel hijau diambil, lalu diperjelas dengan CLAHE (*Contrast Limited Adaptive Histogram Equalization*). Channel hijau dipilih karena umumnya memberi kontras terbaik pada struktur retina.
-3. **Klasifikasi.** Model MobileNet (`model_mobilenet_katarak_new.keras`) memprediksi probabilitas katarak. Nilai ≥ 0,5 dilabeli *Terindikasi Katarak*, selain itu *Tidak Terindikasi Katarak*.
+3. **Klasifikasi.** Model MobileNet (`model_mobilenet_katarak_new.keras`) memprediksi probabilitas katarak. Nilai ≥ 0,5 dilabeli *Terindikasi Katarak*, selain itu akan terlabel *Tidak Terindikasi Katarak*.
 4. **Hasil.** Aplikasi menampilkan gambar asli, hasil CLAHE, label prediksi, dan tingkat keyakinan.
 
 ## Dataset
 
-- **Sumber:** [ISI: nama dan link dataset Kaggle]
+- **Sumber:**  
 - **Jumlah data:** [ISI: jumlah gambar per kelas]
 - **Pembagian data:** [ISI: rasio train/validasi/test yang dipakai pada model final]
 - **Lisensi dataset:** [ISI: lihat halaman dataset di Kaggle]
