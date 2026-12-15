@@ -131,11 +131,3 @@ Buka `http://localhost:8501` di browser. Pemuatan model saat pertama kali bisa m
 Baca lebih lanjut terkait penelitian ini melalui publikasi berikut
 Tabina Shafa Nabila Syahda; Mochamad Nizar Palefi Ma'ady; Berlian Rahmy Lidiawaty. *A Comparative Study of VGG16, MobileNet, and Ensemble Methods on Fundus Image-Based Cataract Detection*, 2025. DOI: https://doi.org/10.1109/ICADEIS65852.2025.10933004
 
-
-
-
-[ISI: pilih lisensi, misalnya MIT, atau tulis "Hak cipta dilindungi" jika belum memilih]
-
----
-
-Dibuat oleh [Tabina Shafa Nabila Syahda](https://github.com/tabinasns).
