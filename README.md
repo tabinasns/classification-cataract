@@ -52,10 +52,10 @@ Evaluasi pada data uji ([ISI: jumlah gambar test]):
 
 | Model | Akurasi | Precision | Recall | F1-score |
 |---|---|---|---|---|
-| VGG16 | 0.96 | [ISI | [ISI] | [ISI] |
-| MobileNetV2 | [ISI] | [ISI] | [ISI] | [ISI] |
+| VGG16 | 0.96 | 0.97 | 0.96 | 0.96 |
+| MobileNetV2 | [0.97 | 0.97 | 0.97 | 0.97 |
 
-[ISI: satu atau dua kalimat kesimpulan, misalnya model mana yang dipakai di aplikasi dan alasannya.]
+Melihat dari hasil percobaan dengan dan tidak menggunakan teknik CLAHE; distribusi data yang merata; dan efisiensi waktu, model Mobilenet menjadi model yang cocok digunakan karena memiliki stabilitas, performa, dan efisiensi yang optimal dibandingkan VGG16
 
 Grafik akurasi, loss, dan confusion matrix tersedia di `main.ipynb`.
 
@@ -128,10 +128,11 @@ Buka `http://localhost:8501` di browser. Pemuatan model saat pertama kali bisa m
 - Aplikasi bukan perangkat medis dan tidak boleh dipakai untuk keputusan klinis.
 
 ## Publikasi
+Baca lebih lanjut terkait penelitian ini melalui publikasi berikut
+Tabina Shafa Nabila Syahda; Mochamad Nizar Palefi Ma'ady; Berlian Rahmy Lidiawaty. *A Comparative Study of VGG16, MobileNet, and Ensemble Methods on Fundus Image-Based Cataract Detection*, 2025. DOI: https://doi.org/10.1109/ICADEIS65852.2025.10933004
 
-[ISI: sitasi jurnal, misalnya Penulis. Judul. Nama konferensi/jurnal, tahun. Link/DOI]
 
-## Lisensi
+
 
 [ISI: pilih lisensi, misalnya MIT, atau tulis "Hak cipta dilindungi" jika belum memilih]
 
