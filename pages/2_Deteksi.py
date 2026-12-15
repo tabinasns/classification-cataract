@@ -23,7 +23,6 @@ model_katarak, model_fundus = load_models()
 model_katarak = tf.keras.models.load_model('model/model_mobilenet_katarak_new.keras', compile=False)
 model_fundus = tf.keras.models.load_model('model/model_mobilenet_fundus.keras', compile=False)
 
-# Resize atur juga jgn lupa, samakan dengan model mu make pixel berapa!!
 # Fungsi preprocessing untuk CLAHE dan konversi ke grayscale
 
 def preprocessing(img):
@@ -292,7 +291,6 @@ if uploaded_file is not None:
     if fundus_predict[0][0] >= 0.5:
         prediction, clahe_image = predict_cataract(image)
                 
-        # INI JUGA PERHATIKAN KATARAK OR NOT NYA, klo kebalik kebalik coba tanda '>' di otak atik
         # Assuming the output is a single probability for the positive class
         if prediction[0][0] >= 0.5:
             predicted_class = 'Terindikasi Katarak'
