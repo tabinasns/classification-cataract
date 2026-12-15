@@ -2,11 +2,11 @@
 
 Aplikasi web berbasis **Streamlit** untuk mengklasifikasikan citra fundus retina menjadi terindikasi **katarak** atau **tidak alias normal**, menggunakan transfer learning (MobileNetV2) hasil perbandingan dengan VGG16. Proyek ini berasal dari tugas akhir (skripsi) dan publikasi ilmiah.
 
-**Demo:** 
+## Demo: 
 https://citrafundus-classification.streamlit.app/
 nb: aplikasi mungkin membutuhkan beberapa detik untuk bisa dijalankan
 
-## Tampilan Aplikasi
+**Tampilan Aplikasi**
 | Terindikasi katarak | Tidak terindikasi katarak | Tidak teridentifikasi
 |---|---|---|
 | ![Hasil katarak](aset/hasil-katarak.png) | ![Hasil normal](aset/hasil-normal.png) | ![Hasil tidak teridentifikasi](aset/hasil-tidakteridentifikasi.png)
@@ -40,10 +40,9 @@ Saat pengguna mengunggah gambar, aplikasi menjalankan alur berikut:
 
 ## Dataset
 
-- **Sumber:**  
-- **Jumlah data:** [ISI: jumlah gambar per kelas]
-- **Pembagian data:** [ISI: rasio train/validasi/test yang dipakai pada model final]
-- **Lisensi dataset:** [ISI: lihat halaman dataset di Kaggle]
+- **Sumber:**  Kaggle https://www.kaggle.com/datasets/gunavenkatdoddi/eye-diseases-classification?select=dataset
+- **Jumlah data:** 500 citra retina normal, 500 citra retina katarak
+- **Pembagian data:** 80% training dan 20% testing 
 
 Dataset **tidak disertakan** di repositori ini. Unduh dari sumber di atas bila ingin melatih ulang model.
 
@@ -53,7 +52,7 @@ Evaluasi pada data uji ([ISI: jumlah gambar test]):
 
 | Model | Akurasi | Precision | Recall | F1-score |
 |---|---|---|---|---|
-| VGG16 | [ISI] | [ISI] | [ISI] | [ISI] |
+| VGG16 | 0.96 | [ISI | [ISI] | [ISI] |
 | MobileNetV2 | [ISI] | [ISI] | [ISI] | [ISI] |
 
 [ISI: satu atau dua kalimat kesimpulan, misalnya model mana yang dipakai di aplikasi dan alasannya.]
