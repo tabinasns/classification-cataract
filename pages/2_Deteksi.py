@@ -9,6 +9,16 @@ from tensorflow.keras.models import load_model # type: ignore
 from PIL import Image
 import base64
 
+@st.cache_resource
+def load_models():
+    katarak = tf.keras.models.load_model(
+        'model/model_mobilenet_katarak_new.keras', compile=False)
+    fundus = tf.keras.models.load_model(
+        'model/model_mobilenet_fundus.keras', compile=False)
+    return katarak, fundus
+
+model_katarak, model_fundus = load_models()
+
 # Load the trained model
 model_katarak = tf.keras.models.load_model('model/model_mobilenet_katarak_new.keras', compile=False)
 model_fundus = tf.keras.models.load_model('model/model_mobilenet_fundus.keras', compile=False)
